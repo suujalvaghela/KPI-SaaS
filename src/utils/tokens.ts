@@ -10,7 +10,7 @@ interface TokenPayload {
 }
 
 export const generateAccessToken = (payload: TokenPayload) => {
-    return jwt.sign(payload, process.env.JWT_SECRET as string, { expiresIn: '1m' })
+    return jwt.sign(payload, process.env.JWT_SECRET as string, { expiresIn: '5d' })
 }
 
 export const generateRefreshToken = (payload: TokenPayload) => {
